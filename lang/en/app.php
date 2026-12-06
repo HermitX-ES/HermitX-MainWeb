@@ -1,0 +1,108 @@
+<?php
+
+return [
+    'nav' => [
+        'products'  => 'Products',
+        'learn'     => 'Learn',
+        'portfolio' => 'Portfolio',
+        'blog'      => 'Blog',
+        'services'  => 'Services',
+        'contact'   => 'Contact',
+    ],
+    'footer' => [
+        'tagline' => 'DIY electronic modules and custom engineering solutions.',
+        'links'   => 'Quick links',
+        'contact' => 'Contact',
+    ],
+    'meta' => [
+        'default_description' => 'HermitX — DIY electronic modules, technical documentation and engineering services.',
+    ],
+    'products' => [
+        'buy_on'     => 'Buy on :store',
+        'specs'      => 'Specifications',
+        'related'    => 'Related products',
+        'all'        => 'All products',
+        'featured'   => 'Featured products',
+        'learn_more' => 'View documentation',
+    	'docs'            => 'Documentation',
+	'buy'             => 'Buy',
+	'back_to_product' => 'Back to product',
+	
+],
+    'learn' => [
+        'intro' => 'Find getting-started guides, wiring references and code examples for our modules.',
+        'difficulty' => [
+            'beginner'     => 'Beginner',
+            'intermediate' => 'Intermediate',
+            'advanced'     => 'Advanced',
+        ],
+        'sections' => [
+            'overview'   => 'Overview',
+            'assembly'   => 'Assembly guide',
+            'code'       => 'Programming',
+            'downloads'  => 'Downloads',
+            'projects'   => 'Projects',
+            'faq'        => 'FAQ',
+            'changelog'  => 'Changelog',
+        ],
+        'downloads' => [
+            'schematics' => 'Schematics',
+            'models3d'   => '3D files',
+            'libraries'  => 'Arduino library',
+            'firmware'   => 'Firmware',
+        ],
+        'buy_module' => 'Buy this module',
+        'version'    => 'Version',
+        'tags'       => 'Tags',
+        'all'        => 'All modules',
+    ],
+    'contact' => [
+        'title'   => 'Contact',
+        'name'    => 'Name',
+        'email'   => 'Email',
+        'subject' => 'Subject',
+        'message' => 'Message',
+        'send'    => 'Send message',
+        'sent'          => 'Message sent! We will get back to you as soon as possible.',
+        'captcha_error' => 'Security check failed. Please try again.',
+        'type'    => [
+            'general' => 'General enquiry',
+            'quote'   => 'Request a quote',
+            'support' => 'Technical support',
+        ],
+    ],
+    'portfolio' => [
+        'client'   => 'Client',
+        'services' => 'Services',
+        'view'     => 'View project',
+        'all'      => 'All projects',
+    ],
+    'blog' => [
+        'read_more'  => 'Read more',
+        'published'  => 'Published on',
+        'categories' => [
+            'tutorial' => 'Tutorial',
+            'news'     => 'News',
+            'project'  => 'Project',
+            'tip'      => 'Tip',
+        ],
+    ],
+    'common' => [
+        'back'       => 'Back',
+        'all'        => 'View all',
+        'loading'    => 'Loading...',
+        'copy_code'  => 'Copy',
+        'copied'     => 'Copied!',
+        'search'     => 'Search',
+        'no_results' => 'No results found.',
+    ],
+'services' => [
+    'tagline'    => 'Custom electronic, mechanical and software engineering solutions for businesses and makers.',
+    'electronic' => ['title' => 'Electronic Design',       'desc' => 'Specialists in IoT, industrial automation and prototyping. PCBs, firmware and embedded systems.'],
+    'mechanical' => ['title' => 'Mechanical Design',       'desc' => 'CAD modelling, 3D design and 3D printing for functional parts and prototypes.'],
+    'software'   => ['title' => 'Software & SaaS',         'desc' => 'Web applications, embedded systems, API integration and cloud applications.'],
+    'diy'        => ['title' => 'DIY Modules',             'desc' => 'High quality components and kits for automation, robotics and advanced electronic systems.'],
+    'production' => ['title' => 'Prototyping & Production','desc' => 'We create functional prototypes and manage series production, from concept to market.'],
+    'cta'        => ['title' => 'Have a project?',         'desc' => 'Tell us your idea and we\'ll help you make it happen. Free quote, no commitment.', 'btn' => 'Request a quote →'],
+],
+];
